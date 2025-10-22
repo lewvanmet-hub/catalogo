@@ -1,0 +1,476 @@
+{
+  "Quesos y Mantequillas": [
+    {
+      "nombre": "Queso Paria Granja Don Bosco",
+      "presentaciones": {
+        "1KG": "S/47",
+        "500g": "S/24"
+      },
+      "enlace": "https://www.solydarperu.com/product/queso-paria-granja-don-bosco-x-1-kg"
+    },
+    {
+      "nombre": "Queso Tilsit Granja Don Bosco",
+      "presentaciones": {
+        "1KG": "S/48",
+        "500g": "S/25"
+      },
+      "enlace": "https://www.solydarperu.com/product/queso-tilsit-granja-don-bosco-x-1-kg"
+    },
+    {
+      "nombre": "Queso Gouda Granja Don Bosco",
+      "presentaciones": {
+        "1KG": "S/48",
+        "500g": "S/25"
+      },
+      "enlace": "https://www.solydarperu.com/product/queso-gouda-granja-don-bosco-x-1-kg"
+    },
+    {
+      "nombre": "Queso Cremoso Con Oregano Granja Don Bosco",
+      "presentaciones": {
+        "1KG": "S/48",
+        "500g": "S/25"
+      },
+      "enlace": "https://www.solydarperu.com/product/queso-cremoso-con-oregano-granja-don-bosco-x-1-kg"
+    },
+    {
+      "nombre": "Queso Andino Granja Don Bosco",
+      "presentaciones": {
+        "1KG": "S/48",
+        "500g": "S/25"
+      },
+      "enlace": "https://www.solydarperu.com/product/queso-andino-granja-don-bosco-x-1-kg"
+    },
+    {
+      "nombre": "Queso Paria Light Granja Don Bosco",
+      "presentaciones": {
+        "1KG": "S/47",
+        "500g": "S/24"
+      },
+      "enlace": "https://www.solydarperu.com/product/queso-paria-light-granja-don-bosco-x-1-kg"
+    }
+  ],
+  "Alimentos Funcionales": [
+    {
+      "nombre": "Delga Plus Infusion Filtrante * 30 Sobres",
+      "presentaciones": {
+        "30 sobres": "S/28"
+      },
+      "enlace": "https://www.solydarperu.com/product/delga-plus-infusion-filtrante-x-30-sobres"
+    },
+    {
+      "nombre": "Flee Lax Infusion Filtrante * 30 Sobres",
+      "presentaciones": {
+        "30 sobres": "S/28"
+      },
+      "enlace": "https://www.solydarperu.com/product/flee-lax-infusion-filtrante-x-30-sobres"
+    },
+    {
+      "nombre": "Higol Life Infusion Filtrante * 30 Sobres",
+      "presentaciones": {
+        "30 sobres": "S/30"
+      },
+      "enlace": "https://www.solydarperu.com/product/higol-life-infusion-filtrante-x-30-sobres"
+    },
+    {
+      "nombre": "Urin Prost Infusion Filtrante * 30 Sobres",
+      "presentaciones": {
+        "30 sobres": "S/30"
+      },
+      "enlace": "https://www.solydarperu.com/product/urin-prost-infusion-filtrante-x-30-sobres"
+    },
+    {
+      "nombre": "Rela Jese Infusion Filtrante * 30 Sobres",
+      "presentaciones": {
+        "30 sobres": "S/30"
+      },
+      "enlace": "https://www.solydarperu.com/product/rela-jese-infusion-filtrante-x-30-sobres"
+    },
+    {
+      "nombre": "Gluco Life Infusion Filtrante * 30 Sobres",
+      "presentaciones": {
+        "30 sobres": "S/32"
+      },
+      "enlace": "https://www.solydarperu.com/product/gluco-life-infusion-filtrante-x-30-sobres"
+    }
+  ],
+  "Snacks": [
+    {
+      "nombre": "Chips papa nativa orgánica pulpa roja Ecofrenda – 40 g",
+      "presentaciones": {
+        "40 g": "S/3"
+      },
+      "enlace": "https://www.solydarperu.com/product/chips-papa-nativa-organica-pulpa-roja-ecofrenda-x-40-g"
+    },
+    {
+      "nombre": "Chips papa nativa orgánica pulpa roja Ecofrenda – 100 g",
+      "presentaciones": {
+        "100 g": "S/7"
+      },
+      "enlace": "https://www.solydarperu.com/product/chips-papa-nativa-organica-pulpa-roja-ecofrenda-x-100-g"
+    },
+    {
+      "nombre": "Chips papa nativa orgánica pulpa azul Ecofrenda – 40 g",
+      "presentaciones": {
+        "40 g": "S/3"
+      },
+      "enlace": "https://www.solydarperu.com/product/chips-papa-nativa-organica-pulpa-azul-ecofrenda-x-40-g"
+    },
+    {
+      "nombre": "Chips papa nativa orgánica pulpa azul Ecofrenda – 100 g",
+      "presentaciones": {
+        "100 g": "S/7"
+      },
+      "enlace": "https://www.solydarperu.com/product/chips-papa-nativa-organica-pulpa-azul-ecofrenda-x-100-g"
+    },
+    {
+      "nombre": "Waraq Kiweat 28 G Pack 5 Barras – Coco",
+      "presentaciones": {
+        "28 g (Pack 5 barras)": "S/11"
+      },
+      "enlace": "https://www.solydarperu.com/product/waraq-kiweat-coco-x-28-g-pack-x-5-barras"
+    },
+    {
+      "nombre": "Waraq Kiweat 28 G Pack 5 Barras – Maní",
+      "presentaciones": {
+        "28 g (Pack 5 barras)": "S/11"
+      },
+      "enlace": "https://www.solydarperu.com/product/waraq-kiweat-mani-x-28-g-pack-x-5-barras"
+    },
+    {
+      "nombre": "Waraq 35 G Pack 6 Barras – Almond",
+      "presentaciones": {
+        "35 g (Pack 6 barras)": "S/20"
+      },
+      "enlace": "https://www.solydarperu.com/product/waraq-almond-x-35-g-pack-x-6-barras"
+    },
+    {
+      "nombre": "Waraq 35 G Pack 6 Barras – Berry",
+      "presentaciones": {
+        "35 g (Pack 6 barras)": "S/20"
+      },
+      "enlace": "https://www.solydarperu.com/product/waraq-berry-x-35-g-pack-x-6-barras"
+    },
+    {
+      "nombre": "Waraq 50 G Pack 6 Barras – Jonjoli",
+      "presentaciones": {
+        "50 g (Pack 6 barras)": "S/17"
+      },
+      "enlace": "https://www.solydarperu.com/product/waraq-jonjoli-x-50-g-pack-x-6-barras"
+    },
+    {
+      "nombre": "Waraq 50 G Pack 6 Barras – Barmani",
+      "presentaciones": {
+        "50 g (Pack 6 barras)": "S/17"
+      },
+      "enlace": "https://www.solydarperu.com/product/waraq-barmani-x-50-g-pack-x-6-barras"
+    }
+  ],
+  "Panela": [
+    {
+      "nombre": "Panela granulada x 500 G",
+      "presentaciones": {
+        "500 G": "S/8"
+      },
+      "enlace": "https://www.solydarperu.com/product/panela-granulada-x-500-g"
+    }
+  ],
+  "Panetones y Turrones": [
+    {
+      "nombre": "Turrón tradicional de Doña Pepa Caritas del Perú * 480 G",
+      "presentaciones": {
+        "480 G": "S/15"
+      },
+      "enlace": "https://www.solydarperu.com/product/turron-tradicional-de-dona-pepa-caritas-del-peru-x-480-g"
+    },
+    {
+      "nombre": "Panetón Tradicional Caritas del Perú x 900 G – Bolsa",
+      "presentaciones": {
+        "900 G (Bolsa)": "S/20"
+      },
+      "enlace": "https://www.solydarperu.com/product/paneton-tradicional-en-bolsa-caritas-del-peru-x-900-g"
+    },
+    {
+      "nombre": "Panetón Tradicional Caritas del Perú x 900 G – Caja",
+      "presentaciones": {
+        "900 G (Caja)": "S/22"
+      },
+      "enlace": "https://www.solydarperu.com/product/paneton-tradicional-en-caja-caritas-del-peru-x-900-g"
+    }
+  ],
+  "Quinua y Maca": [
+    {
+      "nombre": "Quinua Orgánica Cabaña 3901 * 400 G – Tricolor",
+      "presentaciones": {
+        "400 G": "S/10.50"
+      },
+      "enlace": "https://www.solydarperu.com/product/quinua-organica-tricolor-cabana-3901-x-400-g"
+    },
+    {
+      "nombre": "Quinua Orgánica Cabaña 3901 * 400 G – Negra",
+      "presentaciones": {
+        "400 G": "S/11"
+      },
+      "enlace": "https://www.solydarperu.com/product/quinua-organica-negra-cabana-3901-x-400-g"
+    },
+    {
+      "nombre": "Quinua Orgánica Cabaña 3901 * 400 G – Roja",
+      "presentaciones": {
+        "400 G": "S/11"
+      },
+      "enlace": "https://www.solydarperu.com/product/quinua-organica-roja-cabana-3901-x-400-g"
+    },
+    {
+      "nombre": "Quinua Orgánica Cabaña 3901 * 400 G – Blanca",
+      "presentaciones": {
+        "400 G": "S/10"
+      },
+      "enlace": "https://www.solydarperu.com/product/quinua-organica-blanca-cabana-3901-x-400-g"
+    }
+  ],
+  "Café e Infusiones": [
+    {
+      "nombre": "Té Huyro Filtrante – Té negro puro (20 sobres)",
+      "presentaciones": {
+        "20 sobres": "S/2"
+      },
+      "enlace": "https://www.solydarperu.com/product/te-negro-puro-filtrante-te-huyro-x-20-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Té negro puro (100 sobres)",
+      "presentaciones": {
+        "100 sobres": "S/9"
+      },
+      "enlace": "https://www.solydarperu.com/product/te-negro-puro-filtrante-te-huyro-x-100-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Té negro, canela y clavo (20 sobres)",
+      "presentaciones": {
+        "20 sobres": "S/2"
+      },
+      "enlace": "https://www.solydarperu.com/product/te-negro-canela-y-clavo-filtrante-te-huyro-x-20-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Té negro, canela y clavo (100 sobres)",
+      "presentaciones": {
+        "100 sobres": "S/9"
+      },
+      "enlace": "https://www.solydarperu.com/product/te-negro-canela-y-clavo-filtrante-te-huyro-x-100-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Manzanilla (20 sobres)",
+      "presentaciones": {
+        "20 sobres": "S/2"
+      },
+      "enlace": "https://www.solydarperu.com/product/manzanilla-filtrante-te-huyro-x-20-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Manzanilla (100 sobres)",
+      "presentaciones": {
+        "100 sobres": "S/9"
+      },
+      "enlace": "https://www.solydarperu.com/product/manzanilla-filtrante-te-huyro-x-100-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Anís (20 sobres)",
+      "presentaciones": {
+        "20 sobres": "S/2.5"
+      },
+      "enlace": "https://www.solydarperu.com/product/anis-filtrante-te-huyro-x-20-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Anís (100 sobres)",
+      "presentaciones": {
+        "100 sobres": "S/10"
+      },
+      "enlace": "https://www.solydarperu.com/product/anis-filtrante-te-huyro-x-100-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Té verde (20 sobres)",
+      "presentaciones": {
+        "20 sobres": "S/3"
+      },
+      "enlace": "https://www.solydarperu.com/product/te-verde-filtrante-te-huyro-x-20-sobres"
+    },
+    {
+      "nombre": "Té Huyro Filtrante – Té verde (100 sobres)",
+      "presentaciones": {
+        "100 sobres": "S/13"
+      },
+      "enlace": "https://www.solydarperu.com/product/te-verde-filtrante-te-huyro-x-100-sobres"
+    },
+    {
+      "nombre": "Café Cocla Tradición – 500 G tostado y molido",
+      "presentaciones": {
+        "500 G": "S/22"
+      },
+      "enlace": "https://www.solydarperu.com/product/cafe-tostado-y-molido-cocla-tradicion-x-500-g"
+    },
+    {
+      "nombre": "Café Cocla Tradición – 1 Kg tostado y molido",
+      "presentaciones": {
+        "1 Kg": "S/40"
+      },
+      "enlace": "https://www.solydarperu.com/product/cafe-tostado-y-molido-cocla-tradicion-x-1-kg"
+    }
+  ],
+  "Aceites": [
+    {
+      "nombre": "Aceite de Coco del Bosque x 250 ml",
+      "presentaciones": {
+        "250 ml": "S/23"
+      },
+      "enlace": "https://www.solydarperu.com/product/aceite-de-coco-del-bosque-x-250-ml"
+    },
+    {
+      "nombre": "Aceite de Oliva Extra Virgen H60 La Yarada x 250 ml",
+      "presentaciones": {
+        "250 ml": "S/24"
+      },
+      "enlace": "https://www.solydarperu.com/product/aceite-de-oliva-extra-virgen-h60-la-yarada-x-250-ml"
+    },
+    {
+      "nombre": "Aceite de Palta Caritas del Perú x 250 ml",
+      "presentaciones": {
+        "250 ml": "S/35"
+      },
+      "enlace": "https://www.solydarperu.com/product/aceite-de-palta-caritas-del-peru-x-250-ml"
+    },
+    {
+      "nombre": "Aceite de Castaña Amazónica Orgánica Extra Virgen Ascart x 250 ml",
+      "presentaciones": {
+        "250 ml": "S/45"
+      },
+      "enlace": "https://www.solydarperu.com/product/aceite-de-castana-amazonica-organica-extra-virgen-ascart-x-250-ml"
+    }
+  ],
+  "Condimentos": [
+    {
+      "nombre": "Sal de Maras Grano Grueso x 500 g",
+      "presentaciones": {
+        "500 g": "S/7"
+      },
+      "enlace": "https://www.solydarperu.com/product/sal-de-maras-grano-grueso-x-500-g"
+    },
+    {
+      "nombre": "Sal de Maras Grano Semigrueso x 500 g",
+      "presentaciones": {
+        "500 g": "S/7"
+      },
+      "enlace": "https://www.solydarperu.com/product/sal-de-maras-grano-semigrueso-x-500-g"
+    },
+    {
+      "nombre": "Sal de Maras Grano Fino Gourmet x 500 g",
+      "presentaciones": {
+        "500 g": "S/7"
+      },
+      "enlace": "https://www.solydarperu.com/product/sal-de-maras-grano-fino-gourmet-x-500-g"
+    },
+    {
+      "nombre": "Sal de Maras Grano Grueso Frasco c/ Molinillo x 100 g",
+      "presentaciones": {
+        "100 g": "S/11"
+      },
+      "enlace": "https://www.solydarperu.com/product/sal-de-maras-grano-grueso-frasco-c-molinillo-x-100-g"
+    },
+    {
+      "nombre": "Sal de Maras Grano Semigrueso Frasco c/ Molinillo x 100 g",
+      "presentaciones": {
+        "100 g": "S/11"
+      },
+      "enlace": "https://www.solydarperu.com/product/sal-de-maras-grano-semigrueso-frasco-c-molinillo-x-100-g"
+    }
+  ],
+  "Mermeladas": [
+    {
+      "nombre": "Mermelada de Quito Quito Oxamania x 220 g",
+      "presentaciones": {
+        "220 g": "S/12"
+      },
+      "enlace": "https://www.solydarperu.com/product/mermelada-de-quito-quito-oxamania-x-220-g"
+    },
+    {
+      "nombre": "Mermelada de Arándano, Fresa y Mora Oxamania x 220 g",
+      "presentaciones": {
+        "220 g": "S/16"
+      },
+      "enlace": "https://www.solydarperu.com/product/mermelada-de-arandano-fresa-y-mora-oxamania-x-220-g"
+    },
+    {
+      "nombre": "Mermelada de Arándano Oxamania x 220 g",
+      "presentaciones": {
+        "220 g": "S/16"
+      },
+      "enlace": "https://www.solydarperu.com/product/mermelada-de-arandano-oxamania-x-220-g"
+    }
+  ]
+ "Cacao y Copoazu": [
+    {
+      "nombre": "Bombón Pangoa",
+      "presentaciones": {
+        "20G con Piña": "S/3",
+        "20G con Pasas": "S/3",
+        "20G con Naranja": "S/3",
+        "20G con Café": "S/3",
+        "20G con Coco": "S/3"
+      },
+      "descripcion": "Bombones artesanales elaborados con cacao fino Pangoa y rellenos de frutas o café.",
+      "enlaces": {
+        "con Piña": "https://www.solydarperu.com/product/bombon-pangoa-c-pina-x-20-g",
+        "con Pasas": "https://www.solydarperu.com/product/bombon-pangoa-c-pasas-x-20-g",
+        "con Naranja": "https://www.solydarperu.com/product/bombon-pangoa-c-naranja-x-20-g",
+        "con Café": "https://www.solydarperu.com/product/bombon-pangoa-c-cafe-x-20-g",
+        "con Coco": "https://www.solydarperu.com/product/bombon-pangoa-c-coco-x-20-g"
+      }
+    },
+    {
+      "nombre": "Chocolate 50G",
+      "presentaciones": {
+        "Bitter 70% Copoazu Raíces Tambopata": "S/15",
+        "Pangoa con Leche 55% cacao": "S/15",
+        "Pangoa Clásico 70% cacao": "S/15",
+        "Pangoa Happiness 69% cacao": "S/15",
+        "Pangoa con Naranja 70% cacao": "S/15",
+        "Pangoa con Piña 70% cacao": "S/15",
+        "Pangoa con Eucalipto 68% cacao": "S/15",
+        "Bitter 50% cacao Raíces Tambopata": "S/15",
+        "Bitter 70% cacao Raíces Tambopata": "S/15",
+        "Bitter 70% Copoazu con Castaña Raíces Tambopata": "S/15"
+      },
+      "descripcion": "Variedades de chocolate artesanal con cacao Pangoa y Copoazu, en diferentes porcentajes y sabores.",
+      "enlaces": {
+        "Bitter 70% Copoazu Raíces Tambopata": "https://www.solydarperu.com/product/chocolate-bitter-70-copoazu-raices-tambopata-x-50-g",
+        "Pangoa con Leche 55% cacao": "https://www.solydarperu.com/product/chocolate-pangoa-c-leche-55-cacao-x-50-g",
+        "Pangoa Clásico 70% cacao": "https://www.solydarperu.com/product/chocolate-pangoa-clasico-70-cacao-x-50-g",
+        "Pangoa Happiness 69% cacao": "https://www.solydarperu.com/product/chocolate-pangoa-happiness-69-cacao-x-50-g",
+        "Pangoa con Naranja 70% cacao": "https://www.solydarperu.com/product/chocolate-pangoa-c-naranja-70-cacao-x-50-g",
+        "Pangoa con Piña 70% cacao": "https://www.solydarperu.com/product/chocolate-pangoa-c-pina-70-cacao-x-50-g",
+        "Pangoa con Eucalipto 68% cacao": "https://www.solydarperu.com/product/chocolate-pangoa-c-eucaliptus-68-cacao-x-50-g",
+        "Bitter 50% cacao Raíces Tambopata": "https://www.solydarperu.com/product/chocolate-bitter-50-cacao-raices-tambopata-x-50-g",
+        "Bitter 70% cacao Raíces Tambopata": "https://www.solydarperu.com/product/chocolate-bitter-50-cacao-raices-tambopata-x-50-g",
+        "Bitter 70% Copoazu con Castaña Raíces Tambopata": "https://www.solydarperu.com/product/chocolate-bitter-70-copoazu-con-castana-raices-tambopata-x-50-g"
+      }
+    },
+    {
+      "nombre": "Pasta Pura de Cacao Cocla",
+      "presentaciones": {
+        "100G": "S/11",
+        "200G": "S/20"
+      },
+      "descripcion": "Pasta pura de cacao 100% natural, ideal para repostería o preparación de bebidas.",
+      "enlaces": {
+        "100G": "https://www.solydarperu.com/product/pasta-pura-de-cacao-cocla-x-100-g",
+        "200G": "https://www.solydarperu.com/product/pasta-pura-de-cacao-cocla-x-200-g"
+      }
+    },
+    {
+      "nombre": "Chocolate para Taza Caritas del Perú",
+      "presentaciones": {
+        "100G": "S/12"
+      },
+      "descripcion": "Chocolate artesanal para taza con cacao peruano de alta calidad.",
+      "enlaces": {
+        "100G": "https://www.solydarperu.com/product/chocolate-para-taza-caritas-del-peru-x-100-g"
+      }
+    }
+  ]
+}
